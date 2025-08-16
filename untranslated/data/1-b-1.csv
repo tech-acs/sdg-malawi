@@ -1,0 +1,11 @@
+Year,OBS_STATUS,UNIT_MULT,COMMENT_OBS,SOURCE_DETAIL,SERIES,REF_AREA,INCOME_WEALTH_QUANTILE,UNIT_MEASURE,DATA_LAST_UPDATE,TIME_DETAIL,Value
+2004,A,0,This average does not include data for some sectors and can therefore not be directly compared with other countries.,The World Bank,SG_XPD_PR,454,Q1,PT,2025-03-28T00:00:00,2019,20.99876
+2010,A,0,This average does not include data for some sectors and can therefore not be directly compared with other countries.,The World Bank,SG_XPD_PR,454,Q1,PT,2025-03-28T00:00:00,2019,13.65093
+2013,A,0,This average does not include data for some sectors and can therefore not be directly compared with other countries.,The World Bank,SG_XPD_PR,454,Q1,PT,2025-03-28T00:00:00,2019,13.2416
+2016,A,0,This average does not include data for some sectors and can therefore not be directly compared with other countries.,The World Bank,SG_XPD_PR,454,Q1,PT,2025-03-28T00:00:00,2019,17.88989
+2019,A,0,This average does not include data for some sectors and can therefore not be directly compared with other countries.,The World Bank,SG_XPD_PR,454,Q1,PT,2025-03-28T00:00:00,2019,19.04544
+2004,A,0,,The World Bank,SG_XPD_PR_SOC,454,Q1,PT,2025-03-27T00:00:00,2019,20.99876
+2010,A,0,,The World Bank,SG_XPD_PR_SOC,454,Q1,PT,2025-03-27T00:00:00,2019,13.65093
+2013,A,0,,The World Bank,SG_XPD_PR_SOC,454,Q1,PT,2025-03-27T00:00:00,2019,13.2416
+2016,A,0,,The World Bank,SG_XPD_PR_SOC,454,Q1,PT,2025-03-27T00:00:00,2019,17.88989
+2019,A,0,,The World Bank,SG_XPD_PR_SOC,454,Q1,PT,2025-03-27T00:00:00,2019,19.04544

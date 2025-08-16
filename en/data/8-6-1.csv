@@ -1,0 +1,22 @@
+Year,OBS_STATUS,UNIT_MULT,COMMENT_OBS,SOURCE_DETAIL,SERIES,REF_AREA,SEX,AGE,UNIT_MEASURE,DATA_LAST_UPDATE,TIME_DETAIL,Value
+2005,A,0,Repository: ILO-STATISTICS - Micro data processing | Data reference period: Noncalendar year,HIES - Integrated Household Survey,SL_TLF_NEET,454,None,Y15T24,PT,2025-03-15T00:00:00,2020,17.24
+2011,A,0,Repository: ILO-STATISTICS - Micro data processing | Data reference period: Noncalendar year,HIES - Integrated Household Survey,SL_TLF_NEET,454,None,Y15T24,PT,2025-03-15T00:00:00,2020,18.07
+2013,A,0,Repository: ILO-STATISTICS - Micro data processing | Data reference period: Noncalendar year,HIES - Integrated Household Survey,SL_TLF_NEET,454,None,Y15T24,PT,2025-03-15T00:00:00,2020,19.46
+2017,A,0,Repository: ILO-STATISTICS - Micro data processing | Data reference period: Noncalendar year,HIES - Integrated Household Survey,SL_TLF_NEET,454,None,Y15T24,PT,2025-03-15T00:00:00,2020,23.44
+2020,A,0,Repository: ILO-STATISTICS - Micro data processing | Data reference period: Noncalendar year,HIES - Integrated Household Survey,SL_TLF_NEET,454,None,Y15T24,PT,2025-03-15T00:00:00,2020,19.41
+2005,A,0,Repository: ILO-STATISTICS - Micro data processing | Data reference period: Noncalendar year,HIES - Integrated Household Survey,SL_TLF_NEET,454,F,Y15T24,PT,2025-03-15T00:00:00,2020,20.35
+2011,A,0,Repository: ILO-STATISTICS - Micro data processing | Data reference period: Noncalendar year,HIES - Integrated Household Survey,SL_TLF_NEET,454,F,Y15T24,PT,2025-03-15T00:00:00,2020,22.57
+2013,A,0,Repository: ILO-STATISTICS - Micro data processing | Data reference period: Noncalendar year,HIES - Integrated Household Survey,SL_TLF_NEET,454,F,Y15T24,PT,2025-03-15T00:00:00,2020,24.29
+2017,A,0,Repository: ILO-STATISTICS - Micro data processing | Data reference period: Noncalendar year,HIES - Integrated Household Survey,SL_TLF_NEET,454,F,Y15T24,PT,2025-03-15T00:00:00,2020,29.5
+2020,A,0,Repository: ILO-STATISTICS - Micro data processing | Data reference period: Noncalendar year,HIES - Integrated Household Survey,SL_TLF_NEET,454,F,Y15T24,PT,2025-03-15T00:00:00,2020,24.89
+2005,A,0,Repository: ILO-STATISTICS - Micro data processing | Data reference period: Noncalendar year,HIES - Integrated Household Survey,SL_TLF_NEET,454,M,Y15T24,PT,2025-03-15T00:00:00,2020,13.91
+2011,A,0,Repository: ILO-STATISTICS - Micro data processing | Data reference period: Noncalendar year,HIES - Integrated Household Survey,SL_TLF_NEET,454,M,Y15T24,PT,2025-03-15T00:00:00,2020,13.04
+2013,A,0,Repository: ILO-STATISTICS - Micro data processing | Data reference period: Noncalendar year,HIES - Integrated Household Survey,SL_TLF_NEET,454,M,Y15T24,PT,2025-03-15T00:00:00,2020,13.83
+2017,A,0,Repository: ILO-STATISTICS - Micro data processing | Data reference period: Noncalendar year,HIES - Integrated Household Survey,SL_TLF_NEET,454,M,Y15T24,PT,2025-03-15T00:00:00,2020,16.81
+2020,A,0,Repository: ILO-STATISTICS - Micro data processing | Data reference period: Noncalendar year,HIES - Integrated Household Survey,SL_TLF_NEET,454,M,Y15T24,PT,2025-03-15T00:00:00,2020,13.67
+2017,A,0,Repository: ILO-STATISTICS - Micro data processing | Data reference period: Noncalendar year,HIES - Integrated Household Survey,SL_TLF_NEET_19ICLS,454,None,Y15T24,PT,2025-03-15T00:00:00,2020,35.83
+2020,A,0,Repository: ILO-STATISTICS - Micro data processing | Data reference period: Noncalendar year,HIES - Integrated Household Survey,SL_TLF_NEET_19ICLS,454,None,Y15T24,PT,2025-03-15T00:00:00,2020,29.59
+2017,A,0,Repository: ILO-STATISTICS - Micro data processing | Data reference period: Noncalendar year,HIES - Integrated Household Survey,SL_TLF_NEET_19ICLS,454,F,Y15T24,PT,2025-03-15T00:00:00,2020,44.23
+2020,A,0,Repository: ILO-STATISTICS - Micro data processing | Data reference period: Noncalendar year,HIES - Integrated Household Survey,SL_TLF_NEET_19ICLS,454,F,Y15T24,PT,2025-03-15T00:00:00,2020,37.19
+2017,A,0,Repository: ILO-STATISTICS - Micro data processing | Data reference period: Noncalendar year,HIES - Integrated Household Survey,SL_TLF_NEET_19ICLS,454,M,Y15T24,PT,2025-03-15T00:00:00,2020,26.62
+2020,A,0,Repository: ILO-STATISTICS - Micro data processing | Data reference period: Noncalendar year,HIES - Integrated Household Survey,SL_TLF_NEET_19ICLS,454,M,Y15T24,PT,2025-03-15T00:00:00,2020,21.6

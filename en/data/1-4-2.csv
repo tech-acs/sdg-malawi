@@ -1,0 +1,14 @@
+Year,OBS_STATUS,UNIT_MULT,COMMENT_OBS,SOURCE_DETAIL,SERIES,REF_AREA,SEX,UNIT_MEASURE,DATA_LAST_UPDATE,TIME_DETAIL,Value
+2015,A,0,Total population is restricted to household head and wife due to data limitations.,LSMS,SP_LGL_LNDDOC,454,None,PT,2024-11-07T00:00:00,2019,1.9
+2019,A,0,Total population is restricted to household head and wife due to data limitations.,LSMS,SP_LGL_LNDDOC,454,None,PT,2024-11-07T00:00:00,2019,0.62718
+2015,A,0,Total population is restricted to household head and wife due to data limitations.,LSMS,SP_LGL_LNDDOC,454,F,PT,2024-11-07T00:00:00,2019,22.6
+2019,A,0,Total population is restricted to household head and wife due to data limitations.,LSMS,SP_LGL_LNDDOC,454,F,PT,2024-11-07T00:00:00,2019,0.50429
+2015,A,0,Total population is restricted to household head and wife due to data limitations.,LSMS,SP_LGL_LNDDOC,454,M,PT,2024-11-07T00:00:00,2019,5.65293
+2019,A,0,Total population is restricted to household head and wife due to data limitations.,LSMS,SP_LGL_LNDDOC,454,M,PT,2024-11-07T00:00:00,2019,0.78834
+2015,A,0,Total population is restricted to household head and wife due to data limitations.,NBS,SP_LGL_LNDSEC,454,None,PT,2024-11-07T00:00:00,2015,69.7
+2015,A,0,Total population is restricted to household head and wife due to data limitations.,LSMS,SP_LGL_LNDSTR,454,None,PT,2024-11-07T00:00:00,2019,86.8
+2019,A,0,Total population is restricted to household head and wife due to data limitations.,LSMS,SP_LGL_LNDSTR,454,None,PT,2024-11-07T00:00:00,2019,74.71192
+2015,A,0,Total population is restricted to household head and wife due to data limitations.,LSMS,SP_LGL_LNDSTR,454,F,PT,2024-11-07T00:00:00,2019,84.42444
+2019,A,0,Total population is restricted to household head and wife due to data limitations.,LSMS,SP_LGL_LNDSTR,454,F,PT,2024-11-07T00:00:00,2019,73.65443
+2015,A,0,Total population is restricted to household head and wife due to data limitations.,LSMS,SP_LGL_LNDSTR,454,M,PT,2024-11-07T00:00:00,2019,84.96609
+2019,A,0,Total population is restricted to household head and wife due to data limitations.,LSMS,SP_LGL_LNDSTR,454,M,PT,2024-11-07T00:00:00,2019,76.09865

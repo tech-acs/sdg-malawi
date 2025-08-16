@@ -1,0 +1,14 @@
+Year,OBS_STATUS,UNIT_MULT,SOURCE_DETAIL,SERIES,REF_AREA,UNIT_MEASURE,DATA_LAST_UPDATE,TIME_DETAIL,Value
+2015,A,0,"Ministry of Natural Resources, Energy and Mining",SG_HAZ_CMRBASEL,454,PT,2025-03-21T00:00:00,2020-2024,17.0
+2020,A,0,"Ministry of Natural Resources, Energy and Mining",SG_HAZ_CMRBASEL,454,PT,2025-03-21T00:00:00,2020-2024,40.0
+2025,A,0,"Ministry of Natural Resources, Energy and Mining",SG_HAZ_CMRBASEL,454,PT,2025-03-21T00:00:00,2020-2024,100.0
+2025,A,0,Ministry of Natural Resources and Climate Change,SG_HAZ_CMRMNMT,454,PT,2025-03-25T00:00:00,2020-2024,33.33
+2015,A,0,Environmental Affairs Department,SG_HAZ_CMRMNTRL,454,PT,2025-03-21T00:00:00,2020-2024,100.0
+2020,A,0,Environmental Affairs Department,SG_HAZ_CMRMNTRL,454,PT,2025-03-21T00:00:00,2020-2024,100.0
+2025,A,0,Environmental Affairs Department,SG_HAZ_CMRMNTRL,454,PT,2025-03-21T00:00:00,2020-2024,100.0
+2015,A,0,"Environmental Affairs Department /  Ministry of Natural Resources, Energy and Mining",SG_HAZ_CMRROTDAM,454,PT,2025-03-21T00:00:00,2020-2024,84.0
+2020,A,0,"Environmental Affairs Department /  Ministry of Natural Resources, Energy and Mining",SG_HAZ_CMRROTDAM,454,PT,2025-03-21T00:00:00,2020-2024,74.0
+2025,A,0,"Environmental Affairs Department /  Ministry of Natural Resources, Energy and Mining",SG_HAZ_CMRROTDAM,454,PT,2025-03-21T00:00:00,2020-2024,81.97
+2015,A,0,World Environment Situation Room,SG_HAZ_CMRSTHOLM,454,PT,2025-03-21T00:00:00,2020-2024,50.0
+2020,A,0,World Environment Situation Room,SG_HAZ_CMRSTHOLM,454,PT,2025-03-21T00:00:00,2020-2024,100.0
+2025,A,0,World Environment Situation Room,SG_HAZ_CMRSTHOLM,454,PT,2025-03-21T00:00:00,2020-2024,60.0
